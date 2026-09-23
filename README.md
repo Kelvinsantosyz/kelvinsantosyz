@@ -1,131 +1,149 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:060914,50:312e81,100:7c3aed&text=Kelvin%20Santos&fontColor=f8fafc&fontSize=52&fontAlignY=38&desc=Cloud%20%E2%80%A2%20Infrastructure%20%E2%80%A2%20Security&descAlignY=60&animation=fadeIn" alt="Kelvin Santos — Cloud, Infrastructure and Security" />
+
+![Kelvin Santos](https://capsule-render.vercel.app/api?type=waving&height=230&color=0:020617,45:0f3d63,100:0ea5e9&text=Kelvin%20Santos&fontColor=ffffff&fontSize=52&fontAlignY=35&desc=Systems%20Administration%20%E2%80%A2%20Cloud%20Operations%20%E2%80%A2%20IAM%20%E2%80%A2%20Automation&descSize=17&descAlignY=57&animation=fadeIn)
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=760&lines=Building+reliable%2C+secure+and+well-documented+IT+operations;Turning+support+experience+into+systems+and+cloud+expertise)](https://git.io/typing-svg)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's_connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kelvinfelipesantos/)
+[![Email](https://img.shields.io/badge/Email-Get_in_touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:felipedossantoskelvin@gmail.com)
+![São Paulo](https://img.shields.io/badge/S%C3%A3o_Paulo-Brazil-16A34A?style=for-the-badge&logo=googlemaps&logoColor=white)
+
 </div>
 
+## Hello, I'm Kelvin 👋
+
+I'm an **IT Support Analyst** building my career in **Systems Administration and Cloud Operations**. I combine hands-on support experience with identity and access administration, endpoint management, monitoring, documentation, and operational automation.
+
+My approach is simple: **understand the root cause, document the solution, and reduce the chance of the incident happening again.**
+
+| Operational impact | Current direction |
+|---|---|
+| ~**150 tickets/month** handled | Systems Administration |
+| **95% average SLA compliance** | Cloud Support & Operations |
+| ~**20% reduction** in recurring incidents | IAM & Automation |
+
+🎓 Computer Science student at **UNINOVE** · 📍 São Paulo, Brazil
+
+## Professional focus
+
+```text
+IT Operations
+├── Systems        Windows · Windows Server · Linux
+├── Identity       Active Directory · Entra ID · IAM · RBAC · SSO
+├── Workplace      Microsoft 365 · Google Workspace · Intune · SCCM
+├── Observability  Grafana · Zabbix · incident and SLA management
+└── Automation     PowerShell · Apps Script · REST APIs
+```
+
+## Technology toolbox
+
+### Core systems & workplace
+
+<p>
+  <img src="https://skillicons.dev/icons?i=windows,linux,azure" alt="Windows, Linux and Azure" />
+</p>
+
+![Windows Server](https://img.shields.io/badge/Windows_Server-0078D4?style=for-the-badge&logo=windows&logoColor=white)
+![Active Directory](https://img.shields.io/badge/Active_Directory-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
+![Microsoft 365](https://img.shields.io/badge/Microsoft_365-D83B01?style=for-the-badge&logo=microsoftoffice&logoColor=white)
+![Google Workspace](https://img.shields.io/badge/Google_Workspace-4285F4?style=for-the-badge&logo=googleworkspace&logoColor=white)
+![Intune](https://img.shields.io/badge/Microsoft_Intune-2563EB?style=for-the-badge&logo=microsoft&logoColor=white)
+![SCCM](https://img.shields.io/badge/SCCM-512BD4?style=for-the-badge&logo=microsoft&logoColor=white)
+
+### Cloud, identity & security
+
+![Microsoft Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![Entra ID](https://img.shields.io/badge/Microsoft_Entra_ID-6B4EFF?style=for-the-badge&logo=microsoft&logoColor=white)
+![IAM](https://img.shields.io/badge/IAM-111827?style=for-the-badge&logo=auth0&logoColor=white)
+![RBAC](https://img.shields.io/badge/RBAC-334155?style=for-the-badge&logo=letsencrypt&logoColor=white)
+![SSO](https://img.shields.io/badge/SSO_%7C_LDAP-0F766E?style=for-the-badge&logo=okta&logoColor=white)
+![Fortinet](https://img.shields.io/badge/Fortinet-EE3124?style=for-the-badge&logo=fortinet&logoColor=white)
+
+### Automation, monitoring & project tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=powershell,python,bash,docker,git,github,vscode,grafana" alt="PowerShell, Python, Bash, Docker, Git, GitHub, VS Code and Grafana" />
+</p>
+
+![Google Apps Script](https://img.shields.io/badge/Google_Apps_Script-4285F4?style=for-the-badge&logo=googleappsscript&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST_APIs-009688?style=for-the-badge&logo=swagger&logoColor=white)
+![Zabbix](https://img.shields.io/badge/Zabbix-D40000?style=for-the-badge&logo=zabbix&logoColor=white)
+![GLPI](https://img.shields.io/badge/GLPI-0B7285?style=for-the-badge&logo=glpi&logoColor=white)
+
+> Core tools reflect professional experience. Development and container tools also include technologies used in personal projects and labs.
+
+## What I bring to a team
+
+- Incident and request management with prioritization, SLA tracking, escalation, and clear communication
+- Troubleshooting across Windows, applications, endpoints, networks, VPN access, and corporate SaaS
+- User lifecycle administration: onboarding, access changes, licensing, permissions, and offboarding
+- Identity operations with Active Directory, LDAP, SSO, RBAC, Microsoft 365, and Google Workspace
+- Endpoint administration with Microsoft Intune and SCCM
+- Monitoring and operational visibility with Grafana and Zabbix
+- Automation of repetitive tasks with PowerShell, Apps Script, and APIs
+- Knowledge-base creation and process standardization to prevent recurring incidents
+
+## Selected projects
+
 <div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=820&lines=IT+Operations+%26+Systems;Infrastructure+%26+Operations+Support;Active+Directory+%7C+Microsoft+365+%7C+IAM;Azure+%7C+AWS+%7C+Fortinet;PowerShell+%26+Process+Automation" alt="Animated professional focus" />
-  </a>
+
+[![VLRStats](https://github-readme-stats.vercel.app/api/pin/?username=Kelvinsantosyz&repo=VLRStats&theme=transparent&hide_border=true&title_color=38bdf8&text_color=cbd5e1&icon_color=0ea5e9)](https://github.com/Kelvinsantosyz/VLRStats)
+[![Instagram Engagement Analyzer](https://github-readme-stats.vercel.app/api/pin/?username=Kelvinsantosyz&repo=Instagram-engagement-analyzer&theme=transparent&hide_border=true&title_color=38bdf8&text_color=cbd5e1&icon_color=0ea5e9)](https://github.com/Kelvinsantosyz/Instagram-engagement-analyzer)
+
+[![Voice Controlled PC Games](https://github-readme-stats.vercel.app/api/pin/?username=Kelvinsantosyz&repo=Controlando-jogos-no-PC-com-Python-e-reconhecimento-de-voz&theme=transparent&hide_border=true&title_color=38bdf8&text_color=cbd5e1&icon_color=0ea5e9)](https://github.com/Kelvinsantosyz/Controlando-jogos-no-PC-com-Python-e-reconhecimento-de-voz)
+[![LinkedIn Prompts Tips Tricks](https://github-readme-stats.vercel.app/api/pin/?username=Kelvinsantosyz&repo=LinkedIn_Prompts_Tips_Tricks&theme=transparent&hide_border=true&title_color=38bdf8&text_color=cbd5e1&icon_color=0ea5e9)](https://github.com/Kelvinsantosyz/LinkedIn_Prompts_Tips_Tricks)
+
 </div>
 
-## About me
+## Systems & Cloud portfolio roadmap
 
-I'm **Kelvin Santos**, an **IT Infrastructure & Support Analyst** based in São Paulo, Brazil, currently studying **Computer Science at UNINOVE**.
+These are the next case studies I plan to build and document publicly:
 
-- 🖥️ Focused on IT operations, systems administration and production environment support
-- 🛠️ Supporting service continuity through incident handling, troubleshooting and preventive maintenance
-- 🔐 Working with Active Directory, Microsoft 365, Entra ID, IAM and access control
-- ☁️ Building practical knowledge across Azure, AWS and hybrid infrastructure
-- ⚙️ Automating repetitive operational tasks with PowerShell and Python
+| Project | What it will demonstrate | Stack |
+|---|---|---|
+| Hybrid Windows environment | Domain services, policies, identity, and secure cloud integration | Windows Server · AD DS · Entra ID · Azure |
+| Azure infrastructure as code | Repeatable provisioning, networking, and documentation | Azure · Terraform · GitHub Actions |
+| Cloud incident lab | Monitoring, alert triage, runbooks, and post-incident review | Azure Monitor · Grafana · PowerShell |
+| IAM lifecycle automation | Joiner–mover–leaver workflow with validation and audit logs | PowerShell · Microsoft Graph · Entra ID |
+| Hardened Linux application server | Secure configuration, containers, monitoring, and recovery | Linux · Docker · Bash · Zabbix |
 
-## Career objective
+> Roadmap items are planned labs, not completed professional projects. Each repository will include an architecture diagram, setup guide, security decisions, evidence, and lessons learned.
 
-My goal is to grow in **IT Operations & Systems**, working with infrastructure operations support, systems administration, identity and access management, cloud services, incident response and operational automation. I aim to help keep business-critical environments **stable, secure, available and continuously improving**.
+## Certifications
 
-**Target roles:** IT Operations Analyst • Systems Analyst • Infrastructure Analyst • Systems Administrator • Cloud Support Analyst
-
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2300&pause=650&color=22D3EE&center=true&vCenter=true&repeat=true&width=760&height=65&lines=%3E+Monitoring+and+supporting+critical+environments...;%3E+Troubleshooting+incidents+and+restoring+services...;%3E+Managing+identity%2C+access+and+cloud+resources...;%3E+Automating+operations+with+PowerShell+and+Python..." alt="Animated IT operations activities" />
-</div>
-
-## Tech stack
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=aws,azure,python,powershell,js,linux,windows,docker,git,github,vscode&perline=11" alt="Technology stack" />
-</div>
-
-<div align="center">
-  <br />
-  <img src="https://img.shields.io/badge/Active_Directory-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" alt="Active Directory" />
-  <img src="https://img.shields.io/badge/Microsoft_365-D83B01?style=for-the-badge&logo=microsoftoffice&logoColor=white" alt="Microsoft 365" />
-  <img src="https://img.shields.io/badge/Entra_ID-512BD4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Microsoft Entra ID" />
-  <img src="https://img.shields.io/badge/IAM-0F172A?style=for-the-badge&logo=auth0&logoColor=white" alt="Identity and Access Management" />
-  <img src="https://img.shields.io/badge/Operations_Support-0369A1?style=for-the-badge&logo=statuspage&logoColor=white" alt="IT Operations Support" />
-</div>
-
-## Key credentials
-
-<div align="center">
-
-[![AZ-900](https://img.shields.io/badge/Microsoft-AZ--900_Azure_Fundamentals-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)](https://learn.microsoft.com/api/credentials/share/pt-br/KelvinFelipeDosSantos-5391/2270C4739A1CB443?sharingId=549D7128BA0F2CDE)
-[![AD DS](https://img.shields.io/badge/Microsoft_Applied_Skills-Administer_AD_DS-5E5E5E?style=for-the-badge&logo=microsoft&logoColor=white)](https://learn.microsoft.com/api/credentials/share/pt-br/KelvinFelipeDosSantos-5391/24D169D70E544776?sharingId=549D7128BA0F2CDE)
+[![AZ-900](https://img.shields.io/badge/Microsoft-AZ--900-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)](https://learn.microsoft.com/api/credentials/share/pt-br/KelvinFelipeDosSantos-5391/2270C4739A1CB443?sharingId=549D7128BA0F2CDE)
+[![AD DS](https://img.shields.io/badge/Microsoft_Applied_Skills-AD_DS-5E5E5E?style=for-the-badge&logo=microsoft&logoColor=white)](https://learn.microsoft.com/api/credentials/share/pt-br/KelvinFelipeDosSantos-5391/24D169D70E544776?sharingId=549D7128BA0F2CDE)
 [![Google IT Support](https://img.shields.io/badge/Google-IT_Support-4285F4?style=for-the-badge&logo=google&logoColor=white)](https://www.coursera.org/account/accomplishments/specialization/IZCVEZ7UOLU3)
-[![Fortinet NSE 3](https://img.shields.io/badge/Fortinet-NSE_3_Cybersecurity-EE3124?style=for-the-badge&logo=fortinet&logoColor=white)](https://www.credly.com/badges/a549e32f-4c4b-4b2f-b5f9-e2057cdcec14/linked_in_profile)
-[![Fortinet Fundamentals](https://img.shields.io/badge/Fortinet-Certified_Fundamentals-EE3124?style=for-the-badge&logo=fortinet&logoColor=white)](https://www.credly.com/badges/942d8855-80cd-4920-a7d3-43ebe81df15f/linked_in_profile)
-![AWS Incident Response](https://img.shields.io/badge/AWS-Incident_Response_Demonstrated-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+[![Fortinet Fundamentals](https://img.shields.io/badge/Fortinet-Cybersecurity_Fundamentals-EE3124?style=for-the-badge&logo=fortinet&logoColor=white)](https://www.credly.com/badges/942d8855-80cd-4920-a7d3-43ebe81df15f/linked_in_profile)
+[![Fortinet NSE 3](https://img.shields.io/badge/Fortinet-NSE_3-EE3124?style=for-the-badge&logo=fortinet&logoColor=white)](https://www.credly.com/badges/a549e32f-4c4b-4b2f-b5f9-e2057cdcec14/linked_in_profile)
+[![Google Cloud](https://img.shields.io/badge/Google_Cloud-Collaboration_Workflows-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)](https://www.skills.google/public_profiles/43dfcc22-f634-400b-beae-dee550b3299b/badges/26543115)
 
-</div>
-
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2100&pause=500&color=60A5FA&center=true&vCenter=true&repeat=true&width=780&lines=Microsoft+Azure+Fundamentals+%E2%9C%93;Microsoft+Applied+Skills%3A+Active+Directory+%E2%9C%93;Google+IT+Support+Professional+Certificate+%E2%9C%93;Fortinet+Cybersecurity+Credentials+%E2%9C%93;AWS+Incident+Response+Demonstrated+%E2%9C%93" alt="Animated credentials list" />
-</div>
-
-## All certifications & credentials
-
-| Issuer | Certification / credential | Issued | Valid until |
-|---|---|---:|---:|
-| Fortinet | [Fortinet NSE 3 Certified in Cybersecurity](https://www.credly.com/badges/a549e32f-4c4b-4b2f-b5f9-e2057cdcec14/linked_in_profile) | Aug 2026 | Aug 2028 |
-| Microsoft | [Microsoft Applied Skills: Administer Active Directory Domain Services](https://learn.microsoft.com/api/credentials/share/pt-br/KelvinFelipeDosSantos-5391/24D169D70E544776?sharingId=549D7128BA0F2CDE) | Aug 2026 | — |
-| Google | [Implement Cloud Collaboration and Productivity Workflows](https://www.skills.google/public_profiles/43dfcc22-f634-400b-beae-dee550b3299b/badges/26543115) | Aug 2026 | — |
-| Microsoft | [AZ-900: Microsoft Azure Fundamentals](https://learn.microsoft.com/api/credentials/share/pt-br/KelvinFelipeDosSantos-5391/2270C4739A1CB443?sharingId=549D7128BA0F2CDE) | Aug 2026 | — |
-| Udemy | Aprendendo Fortigate Firewall do Zero ao Avançado (NSE4) | Aug 2026 | — |
-| AWS | AWS Data Lakehouse Demonstrated | Jul 2026 | — |
-| AWS | AWS Incident Response Demonstrated | Jun 2026 | Jun 2027 |
-| Fortinet | [Fortinet Certified Fundamentals Cybersecurity](https://www.credly.com/badges/942d8855-80cd-4920-a7d3-43ebe81df15f/linked_in_profile) | May 2026 | May 2028 |
-| Fortinet | [Technical Introduction to Cybersecurity 3.0](https://www.credly.com/badges/e52b1240-9b12-4892-9919-4f59aecbe996/linked_in_profile) | May 2026 | — |
-| Udemy | Windows Server 2025: Domine na prática — Active Directory | Apr 2026 | — |
-| Udemy | Dominando o Linux do Zero na Prática para Iniciantes | Mar 2026 | — |
-| Google | [Google IT Support](https://www.coursera.org/account/accomplishments/specialization/IZCVEZ7UOLU3) | Feb 2026 | — |
-| Google | [System Administration and IT Infrastructure Services](https://www.coursera.org/account/accomplishments/records/KB6QCJJZKGG0) | Feb 2026 | — |
-| Udemy | Arquitetura de Software & Design de Sistemas Modernos | — | — |
-| Udemy | Data Storytelling e Visualização de Dados | Oct 2025 | — |
-| Udemy | Gestão de Processos: Como implantar, conduzir e melhorá-los | Jul 2025 | — |
-| Udemy | ISO 27001: Construindo Políticas de Segurança da Informação | Jul 2025 | — |
-| Udemy | Introdução ao Google Workspace (G Suite) — Seja Administrador | May 2025 | — |
-| Udemy | Arquitetura de Redes | Nov 2024 | — |
-| CertiProf | Cybersecurity Awareness Professional Certification | Nov 2024 | Nov 2027 |
-
-## Featured project
+## GitHub activity
 
 <div align="center">
 
-### [linkedin_prompts_tips_tricks](https://github.com/Kelvinsantosyz/LinkedIn_Prompts_Tips_Tricks)
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Kelvinsantosyz&show_icons=true&theme=transparent&hide_border=true&title_color=38bdf8&text_color=cbd5e1&icon_color=0ea5e9&rank_icon=github" alt="Kelvin's GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kelvinsantosyz&layout=compact&theme=transparent&hide_border=true&title_color=38bdf8&text_color=cbd5e1" alt="Most used languages" />
 
-**A practical collection of prompts, tips and tricks designed to help you improve your LinkedIn profile.**
+<img src="https://streak-stats.demolab.com?user=Kelvinsantosyz&theme=transparent&hide_border=true&ring=0EA5E9&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=CBD5E1&dates=94A3B8&currStreakNum=F8FAFC&sideNums=F8FAFC" alt="GitHub contribution streak" />
 
-Use this repository to strengthen your professional presentation, refine your profile content and communicate your experience more effectively on LinkedIn.
-
-[![View Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Kelvinsantosyz/LinkedIn_Prompts_Tips_Tricks)
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Kelvinsantosyz&bg_color=00000000&color=94a3b8&line=0ea5e9&point=38bdf8&area=true&hide_border=true" alt="Kelvin's contribution graph" />
 
 </div>
 
-<br />
+## Where I'm heading
 
+I'm looking to contribute in **Systems Administration, Infrastructure, Cloud Support, or Cloud Operations**—especially in teams that value reliability, security, documentation, and continuous improvement.
 
-
-## Contribution activity
+If you're building dependable IT environments and believe support experience is a strong foundation for cloud operations, **let's talk.**
 
 <div align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Kelvinsantosyz&bg_color=0d1117&color=a78bfa&line=22d3ee&point=f8fafc&area=true&hide_border=true" alt="Kelvin's contribution graph" />
+
+[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kelvinfelipesantos/)
+[![Email](https://img.shields.io/badge/felipedossantoskelvin%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:felipedossantoskelvin@gmail.com)
+
+![Profile views](https://komarev.com/ghpvc/?username=Kelvinsantosyz&color=0ea5e9&style=flat-square&label=PROFILE+VIEWS)
+
+![Footer](https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:0ea5e9,55:0f3d63,100:020617)
+
 </div>
-
-## Connect with me
-
-<div align="center">
-  <a href="https://www.linkedin.com/in/kelvinfelipesantos/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:felipedossantoskelvin@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://www.instagram.com/kelvin_santoszy/">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-</div>
-
-<div align="center">
-  <br />
-  <img src="https://komarev.com/ghpvc/?username=Kelvinsantosyz&color=7c3aed&style=flat-square&label=PROFILE+VIEWS" alt="Profile views" />
-</div>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:2563eb,50:075985,100:020617&animation=twinkling" alt="Animated footer" />
