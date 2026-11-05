@@ -117,6 +117,19 @@ These are the next case studies I plan to build and document publicly:
 [![Fortinet Fundamentals](https://img.shields.io/badge/Fortinet-Cybersecurity_Fundamentals-EE3124?style=for-the-badge&logo=fortinet&logoColor=white)](https://www.credly.com/badges/942d8855-80cd-4920-a7d3-43ebe81df15f/linked_in_profile)
 [![Fortinet NSE 3](https://img.shields.io/badge/Fortinet-NSE_3-EE3124?style=for-the-badge&logo=fortinet&logoColor=white)](https://www.credly.com/badges/a549e32f-4c4b-4b2f-b5f9-e2057cdcec14/linked_in_profile)
 [![Google Cloud](https://img.shields.io/badge/Google_Cloud-Collaboration_Workflows-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)](https://www.skills.google/public_profiles/43dfcc22-f634-400b-beae-dee550b3299b/badges/26543115)
+[![AWS Data Lakehouse](https://img.shields.io/badge/AWS-Data_Lakehouse_Demonstrated-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white)](https://www.aws.amazon.com/)
+[![AWS Serverless](https://img.shields.io/badge/AWS-Serverless_Demonstrated-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white)](https://www.aws.amazon.com/)
+[![AWS Incident Response](https://img.shields.io/badge/AWS-Incident_Response_Demonstrated-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white)](https://www.aws.amazon.com/)
+[![FinOps FOCUS](https://img.shields.io/badge/FinOps_Foundation-Introduction_to_FOCUS-6B46C1?style=for-the-badge&logo=finopsfoundation&logoColor=white)](https://www.finops.org/focus/)
+[![AI Foundation](https://img.shields.io/badge/CertiProf-AI_Foundation_Microcredential-7C3AED?style=for-the-badge&logo=artificialintelligence&logoColor=white)](https://certiprof.com/)
+[![Google Gemini Enterprise](https://img.shields.io/badge/Google-Introduction_to_Gemini_Enterprise-4285F4?style=for-the-badge&logo=google&logoColor=white)](https://www.skills.google/)
+[![MLOps for Generative AI](https://img.shields.io/badge/DataCamp-MLOps_for_Generative_AI-03EF62?style=for-the-badge&logo=datacamp&logoColor=black)](https://www.datacamp.com/)
+[![Trust and Security Google Cloud](https://img.shields.io/badge/DataCamp-Trust_%26_Security_with_Google_Cloud-03EF62?style=for-the-badge&logo=datacamp&logoColor=black)](https://www.datacamp.com/)
+[![Microsoft 365 Fundamentals](https://img.shields.io/badge/Microsoft_365-Certified_Fundamentals-D83B01?style=for-the-badge&logo=microsoft365&logoColor=white)](https://learn.microsoft.com/credentials/)
+[![Cybersecurity Awareness](https://img.shields.io/badge/CertiProf-Cybersecurity_Awareness-7C3AED?style=for-the-badge&logo=cyberdefenders&logoColor=white)](https://certiprof.com/)
+[![GLPI CMDB Workshop](https://img.shields.io/badge/Servicedesk_Brasil-GLPI_%7C_CMDB_Workshop-0B7285?style=for-the-badge&logo=glpi&logoColor=white)](https://servicedeskbrasil.com.br/)
+
+> Also completed: **AIOps em Produção** (Pós-Graduação AIOps e IA na Engenharia Cloud).
 
 ## GitHub activity
 
