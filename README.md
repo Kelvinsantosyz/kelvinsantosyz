@@ -1,20 +1,12 @@
 <div align="center">
 
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,50:1E3A8A,100:0284C7&height=210&section=header&text=Kelvin%20Felipe%20dos%20Santos&fontSize=36&fontColor=F8FAFC&animation=fadeIn&fontAlignY=36&desc=Cloud%20Operations%20%7C%20IT%20Infrastructure%20%7C%20Observability%20%26%20AIOps&descSize=15&descAlignY=58"/>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,50:1E3A8A,100:0284C7&height=210&section=header&text=Kelvin%20Felipe%20dos%20Santos&fontSize=36&fontColor=F8FAFC&animation=fadeIn&fontAlignY=36&desc=Cloud%20Operations%20%7C%20IT%20Infrastructure%20%7C%20Observability%20and%20AIOps&descSize=15&descAlignY=58"/>
 
   <p>
-    <a href="https://kelvinsantosyz.github.io/kelvinsantosyz/">
-      <img src="https://img.shields.io/badge/PORTFOLIO_PAGE-0284C7?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio Page"/>
-    </a>
-    <a href="https://www.linkedin.com/in/kelvinfelipesantos/">
-      <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-    </a>
-    <a href="https://builder.aws.com/community/@kelvinsantoszy">
-      <img src="https://img.shields.io/badge/AWS_BUILDER_CENTER-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=FF9900" alt="AWS Builder Center"/>
-    </a>
-    <a href="mailto:felipedossantoskelvin@gmail.com">
-      <img src="https://img.shields.io/badge/EMAIL-0F172A?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Email"/>
-    </a>
+    <a href="https://kelvinsantosyz.github.io/kelvinsantosyz/"><img src="https://img.shields.io/badge/PORTFOLIO_PAGE-0284C7?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio Page"/></a>&nbsp;
+    <a href="https://www.linkedin.com/in/kelvinfelipesantos/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>&nbsp;
+    <a href="https://builder.aws.com/community/@kelvinsantoszy"><img src="https://img.shields.io/badge/AWS_BUILDER_CENTER-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=FF9900" alt="AWS Builder Center"/></a>&nbsp;
+    <a href="mailto:felipedossantoskelvin@gmail.com"><img src="https://img.shields.io/badge/EMAIL-0F172A?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Email"/></a>
   </p>
 
   <p>
@@ -173,10 +165,10 @@ operator:
 
 ```mermaid
 flowchart LR
-    A["Telemetry & Monitoring"] --> B["Alert Triage"]
-    B --> C["Root Cause Analysis"]
-    C --> D["Remediation & Validation"]
-    D --> E["Runbooks & Automation"]
+    A["Telemetry &<br/>Monitoring"] --> B["Alert<br/>Triage"]
+    B --> C["Root Cause<br/>Analysis"]
+    C --> D["Remediation &<br/>Validation"]
+    D --> E["Runbooks &<br/>Automation"]
     E -. Continuous Improvement .-> A
 
     classDef ops fill:#0F172A,stroke:#38BDF8,color:#F8FAFC,stroke-width:1.5px
@@ -204,11 +196,7 @@ flowchart LR
 
 <br/><br/>
 
-<a href="https://kelvinsantosyz.github.io/kelvinsantosyz/">
-  <img src="https://img.shields.io/badge/EXPLORE_FULL_PORTFOLIO_PAGE-0284C7?style=for-the-badge&logo=githubpages&logoColor=white" alt="Explore Portfolio"/>
-</a>
-<a href="https://www.linkedin.com/in/kelvinfelipesantos/">
-  <img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"/>
-</a>
+<a href="https://kelvinsantosyz.github.io/kelvinsantosyz/"><img src="https://img.shields.io/badge/EXPLORE_FULL_PORTFOLIO_PAGE-0284C7?style=for-the-badge&logo=githubpages&logoColor=white" alt="Explore Portfolio"/></a>&nbsp;
+<a href="https://www.linkedin.com/in/kelvinfelipesantos/"><img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"/></a>
 
 </div>
